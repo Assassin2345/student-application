@@ -1,0 +1,18 @@
+pluginManagement {
+    repositories {
+        google()  // Для AGP и Google зависимостей
+        mavenCentral()
+        gradlePluginPortal()  // Для Gradle плагинов
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)  // Это вызывает ошибку, если репозитории в build.gradle
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "apigeo"
+include ':app'  // Если модуль app существует
